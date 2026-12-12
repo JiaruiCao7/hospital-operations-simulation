@@ -1,0 +1,5 @@
+parameter,value,fixed,moved,change,low,high
+consultation,12.0000,20.0106,16.1521,-3.8585,-4.8255,-2.8915
+consultation,16.0000,52.7528,42.7575,-9.9953,-11.0057,-8.9849
+assessment probability,0.1500,17.6644,12.8820,-4.7824,-5.6279,-3.9369
+assessment probability,0.3500,51.9091,44.0694,-7.8397,-8.9318,-6.7476

@@ -2,6 +2,7 @@
 
 import numpy as np
 from scipy.optimize import Bounds, LinearConstraint, milp
+
 from .model import expected_visits, fixed
 
 

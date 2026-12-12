@@ -1,10 +1,12 @@
 """Run paired clinic days from the repository root."""
 
 from pathlib import Path
+
 import numpy as np
 import pandas as pd
 from scipy.stats import t
-from .model import config, patients, simulate, metrics
+
+from .model import config, metrics, patients, simulate
 from .staffing import scenarios
 
 
