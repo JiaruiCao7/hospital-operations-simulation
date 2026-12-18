@@ -4,7 +4,7 @@ What happens if two more doctors start seeing patients at 10 am, but the number 
 
 In this synthetic clinic, moving doctor hours towards the morning peak **added 1.31 minutes** to the average wait. Moving nursing hours as well **saved 6.71 minutes** against the same fixed schedule. I kept the patients and their care needs identical within each comparison.
 
-[One-page brief](reports/operational_brief.pdf) · [Technical report](reports/technical_report.pdf) · [Model and assumptions](docs/model.md) · [Reproduce one day](notebooks/one_clinic_day.ipynb)
+[One-page brief](reports/operational_brief.pdf) · [Nine-page report](reports/technical_report.pdf) · [Read on GitHub](reports/technical_report.md) · [Model and assumptions](docs/model.md) · [Reproduce one day](notebooks/one_clinic_day.ipynb)
 
 ![Mean changes in waiting time for three schedules with equal hours. Only moving both teams reduced the wait.](results/wait_change.svg)
 
@@ -48,7 +48,11 @@ python -m hospital_sim.forecast
 python scripts/reports.py
 ```
 
-The reports describe the published experiment. If you change the inputs, review the accompanying text before using the figures. For a quick code walkthrough, follow [patient generation and queues](src/hospital_sim/model.py), [staff allocation](src/hospital_sim/staffing.py) and [paired comparisons](src/hospital_sim/experiment.py).
+The last command redraws the SVG and typesets the [manuscript](reports/technical_report.md) and its [saved figures](reports/figures) using Matplotlib’s bundled fonts by default. The first page doubles as the brief. If you change the inputs, check the text and figures against the new tables.
+
+If the forecast waits differ, check the schedules as well. On days 90 and 103 I found different schedules with the same objective value across two software environments. The report works through day 90.
+
+For a quick code walkthrough, follow [patient generation and queues](src/hospital_sim/model.py), [staff allocation](src/hospital_sim/staffing.py) and [paired comparisons](src/hospital_sim/experiment.py).
 
 ## What is still open?
 
